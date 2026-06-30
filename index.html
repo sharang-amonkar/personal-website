@@ -37,11 +37,6 @@
       100% { background-position: 280% center; }
     }
 
-    @keyframes ambientPulse {
-      0%, 100% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-      50%       { opacity: 1; transform: translate(-50%, -50%) scale(1.12); }
-    }
-
     @keyframes lineExpand {
       0%   { width: 0; opacity: 0; }
       20%  { opacity: 1; }
@@ -72,19 +67,6 @@
       align-items: center;
       justify-content: center;
       overflow: hidden;
-    }
-
-    #ambient {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 74vw;
-      height: 46vh;
-      background: radial-gradient(ellipse at center, rgba(70,150,255,0.18) 0%, rgba(50,120,255,0.07) 48%, transparent 72%);
-      border-radius: 50%;
-      animation: ambientPulse 3.2s ease-in-out infinite;
-      pointer-events: none;
-      transform: translate(-50%, -50%);
     }
 
     #vignette {
@@ -146,7 +128,6 @@
 </head>
 <body>
   <div id="scene">
-    <div id="ambient"></div>
     <div id="vignette"></div>
     <div id="name-container"></div>
     <div id="line"></div>
